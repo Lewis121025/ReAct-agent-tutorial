@@ -231,3 +231,5 @@ RAG 知识库构建脚本：
 
 本项目仅用于学习目的。
 
+Created with ❤️ by Lewis
+
