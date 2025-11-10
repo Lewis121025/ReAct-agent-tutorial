@@ -25,7 +25,7 @@ def simple_calculator(expression: str) -> str:
     """计算数学表达式"""
     try:
         return str(eval(expression))
-    except:
+    except Exception:
         return "计算错误"
 
 @tool
@@ -57,9 +57,9 @@ agent = create_react_agent(llm, tools)
 
 # --- 主循环 ---
 if __name__ == "__main__":
-    print(f"\n--- [LangGraph Agent 已启动] ---")
-    print(f" 已加载"大脑": {llm.model_name}")
-    print(f" 已加载"手脚": {[t.name for t in tools]}")
+    print("\n--- [LangGraph Agent 已启动] ---")
+    print(f" 已加载\"大脑\": {llm.model_name}")
+    print(f" 已加载\"手脚\": {[t.name for t in tools]}")
     print("\n输入 'exit' 退出程序。")
     print("=" * 50)
 
