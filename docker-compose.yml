@@ -14,8 +14,12 @@ services:
     environment:
       - PYTHONUNBUFFERED=1
       - PYTHONIOENCODING=utf-8
+      # OpenRouter API 配置（从 .env 文件读取）
+      - OPENROUTER_API_KEY=${OPENROUTER_API_KEY}
+      - OPENROUTER_API_BASE=${OPENROUTER_API_BASE:-https://openrouter.ai/api/v1}
     stdin_open: true
     tty: true
-    # 如果需要交互式运行，取消下面的注释
-    # command: python first-call.py
+    # 默认运行 first-call.py，可以通过覆盖 command 运行其他脚本
+    # 例如: docker-compose run react-agent python langchain_agent.py
+    command: python first-call.py
 

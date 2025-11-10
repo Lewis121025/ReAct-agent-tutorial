@@ -80,8 +80,11 @@ docker run -it --rm \
 **使用 Docker Compose（推荐）：**
 
 ```bash
-# 启动服务
+# 启动服务（运行 first-call.py）
 docker-compose up
+
+# 运行 langchain_agent.py
+docker-compose run react-agent python langchain_agent.py
 
 # 后台运行
 docker-compose up -d

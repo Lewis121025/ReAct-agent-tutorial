@@ -7,6 +7,7 @@ langchain==0.2.12
 langchain-core==0.2.36
 langchain-community==0.2.11
 langchain-openai==0.1.22
+langgraph>=0.2.0  # LangGraph 框架（用于 langchain_agent.py）
 
 # OpenAI / OpenRouter API
 openai>=1.0.0
