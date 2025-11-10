@@ -1,0 +1,63 @@
+# Lewis 项目知识库
+
+## 项目介绍
+这是一个学习 AI Agent 开发的项目，展示了如何使用 ReAct 范式构建智能代理。
+
+## 核心概念
+
+### ReAct 范式
+ReAct (Reasoning + Acting) 是一种结合推理和行动的 Agent 范式：
+- **Thought**: Agent 思考当前情况
+- **Action**: Agent 选择并执行工具
+- **Observation**: Agent 观察工具执行结果
+- **Final Answer**: Agent 基于观察给出最终答案
+
+### Agent 架构
+1. **大脑 (LLM)**: 负责思考和决策
+2. **记忆 (Message History)**: 保存对话历史
+3. **工具 (Tools)**: Agent 可以调用的函数
+4. **解析器 (Parser)**: 解析 LLM 输出
+
+## 可用工具
+
+### simple_calculator
+- 功能: 执行简单的数学运算
+- 示例: "10 + 5", "20 * 3"
+- 限制: 只支持二元运算
+
+### real_search
+- 功能: 实时互联网搜索
+- 用途: 查询天气、新闻、最新信息
+- 要求: 需要配置 Google Search API
+
+### query_local_knowledge
+- 功能: 查询本地知识库（RAG）
+- 用途: 查询项目内部信息、规则、文档
+- 要求: 需要先运行 build_rag_hf.py 构建索引
+
+### deep_think
+- 功能: 深度逻辑推理
+- 用途: 解决复杂问题、谜题、战略分析
+- 特点: 使用专门的推理模型
+
+## 项目文件说明
+
+- `first-call.py`: 手动实现的 ReAct Agent（学习原理）
+- `langchain_agent.py`: 使用 LangGraph 框架的 Agent（生产环境）
+- `tools.py`: 工具函数定义
+- `build_rag_hf.py`: RAG 知识库构建脚本
+
+## 学习路径
+
+1. 理解 ReAct 范式的基本概念
+2. 学习如何手动实现 Agent 循环
+3. 了解如何使用 LangGraph 框架
+4. 掌握 RAG 知识库的构建和使用
+5. 学习如何集成外部工具（搜索、计算等）
+
+## 注意事项
+
+- 需要配置 OPENROUTER_API_KEY 环境变量
+- 使用 Google Search 需要配置 Custom_Google_Search_API 和 GOOGLE_CSE_ID
+- RAG 功能需要先构建索引才能使用
+

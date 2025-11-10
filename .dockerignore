@@ -1,0 +1,44 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# 虚拟环境
+venv/
+env/
+ENV/
+
+# IDE 配置
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Git
+.git/
+.gitignore
+
+# 环境变量文件（应该在运行时挂载）
+.env
+.env.local
+
+# 文档（可选，如果需要可以保留）
+# README.md
+# PROJECT_STRUCTURE.md
+
+# 向量数据库索引（可以重新构建，或通过卷挂载）
+faiss_index/
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# 日志文件
+*.log
+
+# Docker 相关
+Dockerfile
+.dockerignore
+docker-compose.yml

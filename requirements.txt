@@ -1,0 +1,25 @@
+# 基础环境
+python-dotenv>=1.0.0
+unittest-xml-reporting  # 如果你需要导出测试报告，可选
+
+# LangChain 相关
+langchain==0.2.12
+langchain-core==0.2.36
+langchain-community==0.2.11
+langchain-openai==0.1.22
+
+# OpenAI / OpenRouter API
+openai>=1.0.0
+
+# 向量数据库 & 嵌入
+faiss-cpu>=1.7.4
+# 如果你在GPU环境想加速，可以改成 faiss-gpu
+
+# Google API（实时搜索工具用）
+google-api-python-client>=2.100.0
+
+# Embeddings (DashScope)
+dashscope>=1.16.0  # 阿里云通义千问
+
+# 其他工具
+requests>=2.31.0

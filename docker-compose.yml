@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  react-agent:
+    build: .
+    container_name: react-agent-tutorial
+    volumes:
+      # 挂载 .env 文件（包含 API 密钥）
+      - ./.env:/app/.env:ro
+      # 挂载知识库文件（方便修改）
+      - ./knowledge.txt:/app/knowledge.txt:rw
+      # 挂载向量索引目录（持久化）
+      - ./faiss_index:/app/faiss_index:rw
+    environment:
+      - PYTHONUNBUFFERED=1
+      - PYTHONIOENCODING=utf-8
+    stdin_open: true
+    tty: true
+    # 如果需要交互式运行，取消下面的注释
+    # command: python first-call.py
+
